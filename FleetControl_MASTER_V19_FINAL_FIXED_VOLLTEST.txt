@@ -1,0 +1,4 @@
+app.js: OK
+translations.js: OK
+V19-Final-Fixed-Volltest: OK
+V19_FINAL_FIXED_FULL_OK

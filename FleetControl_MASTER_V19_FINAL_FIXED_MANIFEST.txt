@@ -1,0 +1,29 @@
+FleetControl MASTER V19 FINAL FIXED
+
+Korrigiert:
+- Maximum call stack size exceeded durch rekursive Render/Home-Wrapper entfernt
+- zentrale Final-Core-Logik ohne rekursive Überschreibungen
+
+Sauber kodiert und im Volltest geprüft:
+- alle Logins
+- Rollenrechte
+- Login immer Home
+- Login-Sprache zuerst Deutsch
+- temporäre Sprachwahl inkl. Arabisch RTL
+- Fahrzeugakte speichern + Fahrzeugakte-Archiv
+- feste Fahrzeugzuordnung Chef/Fuhrpark/Stellvertretung/Tamara -> Fahrer
+- Fahrer bestätigt zugewiesenen Zug
+- Fahrerakte mit Fahrzeugzuordnung
+- Schadensmeldung/Fahrermeldung
+- Schaden erscheint in Schadensliste
+- automatische Werkstattauftrag-Erstellung
+- Werkstattstatus Offen/In Bearbeitung/Erledigt
+- Werkstattarchiv
+- Dokumentenverknüpfung über Kennzeichen
+- UI-Blöcke für Fahrerakte und Fahrer-Home
+- kompakte mobile Leiste
+
+Nicht ohne Backend enthalten:
+- echter Mailversand
+- echte Cloud-Synchronisation
+- echte KI-Bildanalyse

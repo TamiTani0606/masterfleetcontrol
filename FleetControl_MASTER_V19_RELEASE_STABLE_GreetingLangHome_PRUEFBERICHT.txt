@@ -1,0 +1,4 @@
+app.js: OK
+translations.js: OK
+Greeting-Lang-Home-Test: OK
+GREETING_LANG_HOME_OK
